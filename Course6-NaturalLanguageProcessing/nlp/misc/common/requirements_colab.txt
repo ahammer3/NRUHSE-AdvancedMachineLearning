@@ -1,6 +1,6 @@
 tqdm
 backports.weakref==1.0.post1
-ChatterBot==0.7.6
+ChatterBot==1.2.14
 enum34==1.1.6
 funcsigs==1.0.2
 gensim==3.8.0
